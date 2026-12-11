@@ -60,7 +60,7 @@ scan the whole network if it is ever compromised.
 
 Decide the host names before the first one goes in:
 
-```
+```text
 <site>-<type>-<location>-<number>      e.g.  main-sw-core-01
                                              main-cam-lobby-03
                                              main-ap-floor2-07
