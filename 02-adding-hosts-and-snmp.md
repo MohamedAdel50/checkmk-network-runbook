@@ -4,7 +4,7 @@
 
 Build a folder tree that matches how you think about the property:
 
-```
+```text
 Main site
   Switches
     Core
@@ -74,7 +74,7 @@ name and address) gets you to the same place.
 
 For a large first pass, prepare a CSV:
 
-```
+```text
 hostname;ipaddress;folder;tag_criticality
 main-sw-core-01;192.0.2.10;Main site/Switches/Core;critical
 main-cam-lobby-03;192.0.2.53;Main site/Cameras/Cameras;nice to know
