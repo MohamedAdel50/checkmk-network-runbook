@@ -1,5 +1,7 @@
 # Checkmk Network Runbook
 
+[![CI](https://github.com/MohamedAdel50/checkmk-network-runbook/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedAdel50/checkmk-network-runbook/actions/workflows/ci.yml)
+
 A practical runbook for monitoring a whole hotel network with Checkmk: switches, firewall, access
 points, cameras, recorders, UPS and the servers in between.
 
